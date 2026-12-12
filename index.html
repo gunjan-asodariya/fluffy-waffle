@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter App</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+.container {
+    width: 350px;
+    padding: 35px;
+    text-align: center;
+    color: white;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #bbb;
+    margin-bottom: 30px;
+}
+
+.counter-box {
+    background: rgba(0,0,0,0.2);
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+#count {
+    font-size: 65px;
+    transition: 0.3s;
+}
+
+#status {
+    margin-top: 10px;
+    color: #aaa;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+.buttons {
+    display: flex;
+    gap: 8px;
+}
+
+button {
+    flex: 1;
+    padding: 12px 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#decrease {
+    background: #ff5252;
+    color: white;
+}
+
+#reset {
+    background: #64748b;
+    color: white;
+}
+
+#increase {
+    background: #10b981;
+    color: white;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    filter: brightness(1.15);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Counter App</h1>
+        <p class="subtitle">Track every count</p>
+
+        <div class="counter-box">
+            <h2 id="count">0</h2>
+            <p id="status">Zero State</p>
+        </div>
+
+        <div class="buttons">
+            <button id="decrease">- Decrease</button>
+            <button id="reset">Reset</button>
+            <button id="increase">+ Increase</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
